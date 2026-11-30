@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Emberfall Vale — a survival game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #10160e; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Georgia, serif; }
+  #wrap { position: relative; width: 1280px; max-width: 100vw; }
+  canvas { display: block; width: 100%; height: auto; background: #24351f; cursor: crosshair; image-rendering: auto; }
+  #note { color: #8fa383; font-size: 12px; text-align: center; padding: 6px 0 0; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="note">Emberfall Vale — an original survival game. WASD to move, click or Space to chop and fight, E to gather, C to craft, B to build.</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
